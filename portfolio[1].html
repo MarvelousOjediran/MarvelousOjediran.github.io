@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Python projects by Marvelous Ojediran.">
+  <title>Portfolio | Marvelous Ojediran</title>
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">Marvelous Ojediran</a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a class="active" href="portfolio.html">Portfolio</a>
+      <a href="bio.html">Bio</a>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" type="button" aria-label="Switch color theme">Dark mode</button>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">Menu</button>
+    </div>
+  </header>
+  <nav class="mobile-nav" aria-label="Mobile navigation">
+    <a href="index.html">Home</a>
+    <a class="active" href="portfolio.html">Portfolio</a>
+    <a href="bio.html">Bio</a>
+  </nav>
+
+  <main class="page-main">
+    <section class="page-intro">
+      <p class="eyebrow">SELECTED WORK</p>
+      <h1>My Portfolio</h1>
+      <p>Here are four projects that show my experience with Python, programming logic, databases, and API integration.</p>
+    </section>
+
+    <section class="project-grid" aria-label="Featured projects">
+      <article class="project-card">
+        <div class="project-number">01</div>
+        <p class="project-type">PYTHON · SQLITE</p>
+        <h2>Banking Application</h2>
+        <p>Developed a Python banking application with SQLite database integration to store and manage account information. Persistent storage allows account information to remain available across application sessions.</p>
+        <div class="tag-list"><span>Python</span><span>SQLite</span><span>Database</span></div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-number">02</div>
+        <p class="project-type">PYTHON · TWITTER API</p>
+        <h2>Twitter Automation Bot</h2>
+        <p>Built a Python bot that monitors mentions and automatically responds with image content. The project uses external API integration to automate interactions and generate dynamic responses.</p>
+        <div class="tag-list"><span>Python</span><span>API integration</span><span>Automation</span></div>
+        <a class="text-link" href="https://github.com/MarvelousOjediran/Twitter-Bot" target="_blank" rel="noopener">GitHub repository <span aria-hidden="true">→</span></a>
+      </article>
+
+      <article class="project-card">
+        <div class="project-number">03</div>
+        <p class="project-type">PYTHON</p>
+        <h2>Rock Paper Scissors</h2>
+        <p>Created an interactive Rock Paper Scissors game using player input, conditional logic, and program flow to determine and display the result of each round.</p>
+        <div class="tag-list"><span>Python</span><span>Conditionals</span><span>User input</span></div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-number">04</div>
+        <p class="project-type">PYTHON</p>
+        <h2>Temperature Converter</h2>
+        <p>Developed a program that converts temperatures between different scales, using mathematical conversion logic and user input handling to return accurate results.</p>
+        <div class="tag-list"><span>Python</span><span>Math</span><span>Input handling</span></div>
+      </article>
+    </section>
+
+    <section class="portfolio-note">
+      <h2>More projects coming as I build.</h2>
+      <p>I'm continuing to develop my Python skills and will add more projects as they are ready to share.</p>
+      <a class="button button-primary" href="https://github.com/MarvelousOjediran" target="_blank" rel="noopener">Visit my GitHub</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Marvelous Ojediran</p>
+    <a href="https://www.linkedin.com/in/marvelous-ojediran-a252832a2/" target="_blank" rel="noopener">LinkedIn</a>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
